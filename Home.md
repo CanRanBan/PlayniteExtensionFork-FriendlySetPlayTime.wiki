@@ -18,6 +18,6 @@ Currently set values for play time, completion status and last activity will be 
 
 Only values with a ✅ on the left side (automatically enabled if using the corresponding control) will be changed after pressing "Save".
 
-Input of higher values (30 hours instead of 1 day and 6 hours) or decimal input (allowing 0.6 hours instead of 36 minutes) for play time is possible.
+Input of higher values (30 hours instead of 1 day and 6 hours) or decimal input (allowing 0.6 hours instead of 36 minutes) for play time is possible:
 
 ![Friendly Set Play Time - Window - Decimal Input](https://raw.githubusercontent.com/CanRanBan/PlayniteExtensionFork-FriendlySetPlayTime/refs/heads/main/Examples/Friendly%20Set%20Play%20Time%20-%20Window%20-%20Decimal%20Input.webp)
